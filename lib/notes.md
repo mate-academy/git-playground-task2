@@ -1,0 +1,1 @@
+Fixed the `matches` function to check whether the note contains the term, instead of checking if it equals the term
