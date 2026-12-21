@@ -40,6 +40,7 @@ function main() {
       break;
     }
     case "delete": {
+      console.log("obacht!");
       const id = Number(rest[0]);
       const ok = store.remove(id);
       console.log(ok ? `Deleted note #${id}` : `No note #${id} found`);
