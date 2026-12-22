@@ -1,0 +1,1 @@
+Commit message: Fixed matching function on store.js to find terms containing the terms and not the exact term. 
