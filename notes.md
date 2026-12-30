@@ -1,0 +1,1 @@
+Fixded the function that compare the term inside the note que match any note that contains the term instead to exactly the term.
